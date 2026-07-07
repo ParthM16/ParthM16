@@ -1,19 +1,59 @@
-![logo](https://github.com/ParthM16/ParthM16/blob/main/Data%20Analyst%20Banner.png)
+<div align="center">
+  <img src="https://github.com/ParthM16/ParthM16/blob/main/Data%20Analyst%20Banner.png" alt="Parth Maheshwari Banner" />
+</div>
+
 <h1 align="center">Hi 👋, I'm Parth Maheshwari</h1>
-<h3 align="center">A passionate Data Analyst from United States</h3>
+<h3 align="center">Data Analyst/Analytics Engineer & Applied AI Builder</h3>
 
-<img align='right' alt='Data Analyst' width='400' src='https://cdn.dribbble.com/users/8619169/screenshots/16116886/media/a63d64bcccad878cb9dfdb9a9f6b6416.gif'>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=parthm16&label=Profile%20views&color=0e75b6&style=flat" alt="parthm16" /> </p>
-
-- 👨‍💻 All of my projects are available at [https://github.com/ParthM16](https://github.com/ParthM16)
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/maheshwariparth/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/maheshwariparth/" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://parthm16.github.io/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-View_My_Work-2EA043?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=parthm16&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> </p>
+---
 
-<!--<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=parthm16&show_icons=true&locale=en&layout=compact" alt="parthm16" /></p>-->
+### 🚀 About Me
+
+I am a Data Analyst with an MS in Information Systems, driven by a deep curiosity for how things work under the hood. Recently, I've transitioned my focus toward **Applied AI**, participating in Google hackathons and translating my knowledge into production-grade pipelines. 
+
+* 🔭 **Currently Building:** AI agents, RAG pipelines, and tools that bridge the gap between complex databases and natural language.
+* 📊 **Background:** 2+ years of experience driving sales insights, migrating massive datasets, and optimizing backend data engineering workflows.
+* 🎯 **Focus:** LLMs (Gemini, GPT, Claude), Vector Search, Prompt Engineering, and end-to-end Data Pipelines.
+* 💬 **Ask me about:** Converting text to SQL, extracting insights from messy data, or Andrej Karpathy's latest deep dives!
+
+---
+
+### 💻 Tech Stack
+<img align="right" alt="Coding GIF" width="350" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
+
+**AI & Machine Learning**<br>
+![RAG](https://img.shields.io/badge/RAG-000000?style=flat-square&logo=openai&logoColor=white)
+![LLMs](https://img.shields.io/badge/LLMs_(Gemini,_GPT,_Claude)-412991?style=flat-square&logo=anthropic&logoColor=white)
+![Vector Search](https://img.shields.io/badge/Vector_Search/FAISS-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+
+**Data Engineering & Cloud**<br>
+![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=google-cloud&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
+![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=google-cloud&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
+![Pentaho](https://img.shields.io/badge/Pentaho-005C8A?style=flat-square)
+
+**Languages & Visualization**<br>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-003B57?style=flat-square&logo=postgresql&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+
+<br clear="both">
+
+---
+
+### ✨ Featured AI Projects
+
+* 🤖 **[Text-to-SQL AI Agent](https://github.com/ParthM16/text2sql-agent):** A 12-node RAG-powered agent built with Google Gemini and FAISS. It reduces data retrieval time to seconds, automatically converts natural language to SQL, and includes a learning loop to prevent errors.
+* 👁️ **StudyLens (Multimodal Agent):** A prototype built during the Google Gemini Live Agent Hackathon that allows users to point a camera at a problem and chat with an AI agent to resolve their curiosity.
