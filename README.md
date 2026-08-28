@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://github.com/ParthM16/ParthM16/blob/main/Data%20Analyst%20Banner%20v2.png" alt="Parth Maheshwari Banner Picture" />
+  <img src="https://github.com/ParthM16/ParthM16/blob/main/Data%20Analyst%20Banner%20v3.png" alt="Parth Maheshwari Banner Picture" />
 </div>
 
 <h1 align="center">Hi 👋, I'm Parth Maheshwari</h1>
