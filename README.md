@@ -16,10 +16,10 @@
 
 ### 🚀 About Me
 
-I am an Analytics Engineer with 2+ years of experience in the Retail and Automotive industries and an MS in Information Systems, driven by a deep curiosity for how things work under the hood. Recently, I've transitioned my focus toward **Applied AI**, participating in Google hackathons and translating my knowledge into production-grade pipelines.
+I am an Analytics Engineer with 2+ years of experience in the Retail and Automotive industries, driven by a deep curiosity for how things work under the hood. Recently, I've transitioned my focus toward **Applied AI**, participating in Google hackathons and translating my knowledge into production-grade pipelines.
 
-* 🎓 **Education:** Master's in Data Science (In Progress).
-* 💼 **Availability:** Actively seeking Internships, Co-Op, and Full-Time roles in Analytics/Data Engineering and Applied AI.
+* 🎓 **Education:** MS in Information Systems (Completed) | Master's in Data Science (In Progress).
+* 💼 **Availability:** Actively seeking Internship, Co-Op, and Full-Time roles in Analytics, Data Engineering, and Applied AI.
 * 🛠️ **What I Build:** Production-grade AI agents (like my Text-to-SQL engine), RAG pipelines, and modern data architectures that bridge complex databases and natural language.
 * 📊 **Background:** 2+ years of experience driving sales insights, migrating massive datasets, and optimizing backend data engineering workflows.
 * 🎯 **Focus:** LLMs (Gemini, GPT, Claude), Vector Search, Prompt Engineering, and end-to-end Data Pipelines.
