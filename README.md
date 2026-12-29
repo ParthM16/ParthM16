@@ -20,7 +20,7 @@ I am an Analytics Engineer with 2+ years of experience in the Retail and Automot
 
 * 🎓 **Education:** MS in Information Systems (Completed) | Master's in Data Science (In Progress).
 * 💼 **Availability:** Actively seeking Internship, Co-Op, and Full-Time roles in Analytics, Data Engineering, and Applied AI.
-* 🛠️ **What I Build:** Production-grade AI agents (like my Text-to-SQL engine), RAG pipelines, and modern data architectures that bridge complex databases and natural language.
+* 🛠️ **What I Build:** AI agents (like my Text-to-SQL agent), RAG pipelines, and modern data architectures that bridge complex databases and natural language.
 * 📊 **Background:** 2+ years of experience driving sales insights, migrating massive datasets, and optimizing backend data engineering workflows.
 * 🎯 **Focus:** LLMs (Gemini, GPT, Claude), Vector Search, Prompt Engineering, and end-to-end Data Pipelines.
 * 💬 **Ask me about:** Converting text to SQL, extracting insights from messy data, or Andrej Karpathy's latest deep dives!
@@ -57,5 +57,5 @@ I am an Analytics Engineer with 2+ years of experience in the Retail and Automot
 
 ### ✨ Featured AI Projects
 
-* 🤖 **[Text-to-SQL AI Agent](https://github.com/ParthM16/text2sql-agent):** A 12-node RAG-powered agent built with Google Gemini and FAISS. It reduces data retrieval time to seconds, automatically converts natural language to SQL, and includes a learning loop to prevent errors.
+* 🤖 **[Text-to-SQL AI Agent](https://github.com/ParthM16/text2sql-agent):** A multi-node RAG agent built with Google Gemini and FAISS, with Ollama failover. It answered plain-English data questions in under 30 seconds in 95% of 87 test runs. In a 75-run benchmark, 100% of its SQL ran without errors and 91% matched gold SQL at the value level.
 * 👁️ **StudyLens (Multimodal Agent):** A prototype built during the Google Gemini Live Agent Hackathon that allows users to point a camera at a problem and chat with an AI agent to resolve their curiosity.
